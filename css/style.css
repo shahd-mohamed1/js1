@@ -1,0 +1,47 @@
+
+body{
+    background-image:linear-gradient( rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../beautiful-island.jpg');
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    text-align: center;
+    padding-top: 100px;
+   
+}
+h1{
+    font-size: 80px;
+     font-family: "Libre Baskerville", serif;
+     font-weight: bold;
+      background: linear-gradient(to right, #ffffff, #00c6ff, #0072ff);
+     background-clip: text;
+  color: transparent;
+}
+p{
+    font-size: 35px;
+    font-weight: 400;
+     font-family: "Libre Baskerville", serif;
+     color: #ffffff;
+
+}
+ button {
+      padding: 12px 24px;
+      font-size: 30px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: linear-gradient(to right, #0072ff, #00c6ff);
+    }
+    
+ #quote {
+      font-size: 22px;
+      color: #00c6ff;
+    }
+   
